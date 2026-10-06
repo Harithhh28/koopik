@@ -10,10 +10,11 @@
 
             {{-- Desktop Navigation --}}
             <div class="hidden md:flex items-center gap-8">
-                <a href="#home" id="nav-home" class="text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">Home</a>
-                <a href="#features" id="nav-features" class="text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">Features</a>
-                <a href="#how-it-works" id="nav-how-it-works" class="text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">How It Works</a>
-                <a href="#about" id="nav-about" class="text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">About</a>
+                <a href="#home" id="nav-home" class="nav-link text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">Home</a>
+                <a href="#features" id="nav-features" class="nav-link text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">Features</a>
+                <a href="#how-it-works" id="nav-how-it-works" class="nav-link text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">How It Works</a>
+                <a href="#about" id="nav-about" class="nav-link text-sm font-medium text-gray-600 hover:text-koopik-700 transition-colors duration-200">About</a>
+                <a href="mailto:koopik26@yahoo.com" id="nav-get-started" class="btn-primary text-white text-sm font-semibold px-5 py-2.5 rounded-xl">Get Started</a>
             </div>
 
 

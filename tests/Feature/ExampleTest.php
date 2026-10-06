@@ -14,6 +14,19 @@ class ExampleTest extends TestCase
     {
         $response = $this->get('/');
 
-        $response->assertStatus(200);
+        $response->assertOk()
+            ->assertSee('Modernising Your')
+            ->assertSee('Explore Features');
+    }
+
+    public function test_authentication_and_account_pages_are_not_available(): void
+    {
+        foreach (['/login', '/register', '/dashboard', '/profile'] as $path) {
+            $this->get($path)->assertNotFound();
+        }
+
+        foreach (['/login', '/register'] as $path) {
+            $this->post($path)->assertNotFound();
+        }
     }
 }
